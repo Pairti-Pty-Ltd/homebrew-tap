@@ -1,9 +1,9 @@
 cask "pairti-lens" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.4.2"
-  sha256 arm:   "07ca2de3354ec27f186cd9a9b73aad830290ed94b53c730a19ee816eec9fea6c",
-         intel: "9268c99e7f66294eb8859edeee1257de191c5b4e2d133ebae3ff8965cab43ff6"
+  version "0.4.3"
+  sha256 arm:   "440be7f3ee56207957d987fa477a5e9b1bd9f75a368c9a1e1b48c606544885fe",
+         intel: "d762a143206406311a75d082fd95edb849e4e173657a07fdeaf78bc4e0770bca"
 
   url "https://github.com/Pairti-Pty-Ltd/lens/releases/download/v#{version}/Lens-v#{version}-#{arch}.zip"
   name "Pairti Lens"
